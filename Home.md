@@ -1,0 +1,3 @@
+Lektion i WES vecka 5 // William Dahlbom 3A 
+
+Under dagens lektion har jag försökt att skapa en databas utifrån mitt ER-diagram så att jag har med alla olika tabeller och dess entiteter/attribut. Det strulade lite först att få in tabellen i min projektmapp på github så jag fick göra om den men det var inga konstigheter. Senare började jag att stapla upp mina vyer och mappar inom projektet så jag nu har en db, public, misc och views mapp där även databasen är placerad i db, mappen. Sedan började jag att skapa en sida för app.rb och skrev in alla program som behöver stödjas samt så skrev jag enable sessions för det kan komma till användning senare. 
