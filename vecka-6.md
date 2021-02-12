@@ -1,0 +1,1 @@
+Idag har jag haft det lite kämpigt, vet inte riktigt hur jag ska börja, har för det mesta läst lite powerpoints och arbetat med templatering i VSC och staplat upp olika SLIM filer som exempelvis layout.slim osv. Mer än så har jag inte åstadkommit idag tyvärr. 
