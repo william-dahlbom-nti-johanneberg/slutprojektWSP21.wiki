@@ -1,0 +1,2 @@
+Hade ännu svårare att komma igång idag, vet inte riktigt vart jag ska börja med färdigställa CRUD:et för Update och skapade en slimfil edit.slim och anroppade den dynamsiska raouten i app.rb. Sedan skrev jag in så att tabellen kategorier anropas i slimfilen för filmer. 
+//William Dahlbom 3A
